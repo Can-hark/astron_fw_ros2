@@ -5,6 +5,28 @@ PX4 SITL + Gazebo üzerinde çalışan bir Cessna modelini, **MAVSDK kullanmadan
 
 Paket üç node'dan oluşan modüler bir sistemdir: telemetriyi okuyup özetleyen bir node, bu verinin sağlığını denetleyen bir node ve görevi yöneten bir node. Görev node'u uçağı kaldırır, belirlenen noktaya götürür, orada bekletir ve eve döndürür. Veri sağlığı bozulursa görevi yarıda bırakıp uçağı eve getirir.
 
+## Teslim dosyaları
+
+| Teslim | Dosya |
+| --- | --- |
+| ROS 2 Python paketi | Bu depo (`astron_fw_ros2/`, `setup.py`, `package.xml`) |
+| Node'lar ve topic'ler | Aşağıdaki "Node'lar ve topic'ler" tablosu |
+| Sistem mimarisi diyagramı | [docs/astron_mimari.png](docs/astron_mimari.png) |
+| Kurulum dokümanı | [docs/KURULUM.md](docs/KURULUM.md) |
+| MAVSDK ve ROS 2 karşılaştırması | [docs/MAVSDK_vs_ROS2.md](docs/MAVSDK_vs_ROS2.md) |
+| Simülasyon videosu | Aşağıdaki "Simülasyon videosu" bölümü |
+
+## Sistem mimarisi
+
+![Sistem mimarisi](docs/astron_mimari.png)
+
+## Simülasyon videosu
+
+
+
+https://github.com/user-attachments/assets/c3484c5d-8776-45e5-833a-def577b0100a
+
+
 ## Ortam
 
 | Bileşen | Sürüm |
