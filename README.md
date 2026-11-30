@@ -19,6 +19,9 @@ Paket üç node'dan oluşan modüler bir sistemdir: telemetriyi okuyup özetleye
 ## Sistem mimarisi
 
 ![Sistem mimarisi](docs/astron_mimari.png)
+Diyagramdaki ROS 2 bağlantıları, çalışan sistemde `rqt_graph` ile doğrulanmıştır. PX4 bir ROS 2 node'u olmadığı için grafikte görünmez; `/fmu/...` topic'leri PX4 adına Agent tarafından yayınlanır.
+
+![rqt_graph](docs/rqt_graph.png)
 
 ## Simülasyon videosu
 
