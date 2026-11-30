@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="780" viewBox="0 0 1440 780" font-family="DejaVu Sans, Arial, sans-serif">
+  <defs>
+    <marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+    <marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+    <marker id="aK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+  </defs>
+
+  <rect width="1440" height="780" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="40" y="44" font-size="24" font-weight="bold" fill="#111827">ASTRON — ROS 2 Tabanlı Sabit Kanatlı Otonom Kontrol: Sistem Mimarisi</text>
+  <text x="40" y="70" font-size="14" fill="#4b5563">PX4 v1.14.3 SITL + Gazebo (rc_cessna) · Micro XRCE-DDS Agent · ROS 2 Humble · Python (rclpy) · MAVSDK kullanılmıyor</text>
+
+  <!-- ROS 2 domain -->
+  <rect x="580" y="96" width="840" height="560" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="600" y="122" font-size="15" font-weight="bold" fill="#475569">ROS 2 Humble (DDS) — paket: astron_fw_ros2</text>
+
+  <!-- PX4 box -->
+  <rect x="40" y="160" width="230" height="300" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="155" y="190" font-size="17" font-weight="bold" text-anchor="middle" fill="#78350f">PX4 Otopilot (SITL)</text>
+  <text x="155" y="212" font-size="13" text-anchor="middle" fill="#92400e">v1.14.3</text>
+  <rect x="62" y="232" width="186" height="80" rx="8" fill="#fffbeb" stroke="#d97706"/>
+  <text x="155" y="262" font-size="15" font-weight="bold" text-anchor="middle" fill="#78350f">uORB</text>
+  <text x="155" y="284" font-size="12" text-anchor="middle" fill="#92400e">PX4 iç mesajlaşması</text>
+  <text x="155" y="300" font-size="12" text-anchor="middle" fill="#92400e">(130 topic)</text>
+  <rect x="62" y="340" width="186" height="96" rx="8" fill="#fffbeb" stroke="#d97706"/>
+  <text x="155" y="368" font-size="14" font-weight="bold" text-anchor="middle" fill="#78350f">uxrce_dds_client</text>
+  <text x="155" y="388" font-size="12" text-anchor="middle" fill="#92400e">(istemci)</text>
+  <text x="155" y="408" font-size="11" text-anchor="middle" fill="#92400e">dds_topics.yaml'daki</text>
+  <text x="155" y="424" font-size="11" text-anchor="middle" fill="#92400e">topic'leri aktarır</text>
+  <line x1="155" y1="312" x2="155" y2="338" stroke="#b45309" stroke-width="2" marker-end="url(#aK)" marker-start="url(#aK)"/>
+
+  <!-- Gazebo -->
+  <rect x="40" y="530" width="230" height="100" rx="12" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+  <text x="155" y="568" font-size="17" font-weight="bold" text-anchor="middle" fill="#0c4a6e">Gazebo</text>
+  <text x="155" y="592" font-size="13" text-anchor="middle" fill="#075985">rc_cessna_0</text>
+  <text x="155" y="612" font-size="12" text-anchor="middle" fill="#075985">fizik + sensör simülasyonu</text>
+  <line x1="155" y1="462" x2="155" y2="528" stroke="#374151" stroke-width="2" marker-end="url(#aK)" marker-start="url(#aK)"/>
+  <text x="165" y="500" font-size="11" fill="#374151">sensör / motor</text>
+
+  <!-- QGC -->
+  <rect x="330" y="530" width="200" height="100" rx="12" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+  <text x="430" y="568" font-size="16" font-weight="bold" text-anchor="middle" fill="#1f2937">QGroundControl</text>
+  <text x="430" y="590" font-size="12" text-anchor="middle" fill="#374151">yer istasyonu (MAVLink)</text>
+  <text x="430" y="608" font-size="11" text-anchor="middle" fill="#374151">uçuş öncesi kontrol için</text>
+  <path d="M328,560 C300,560 290,470 272,440" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#aK)" marker-start="url(#aK)"/>
+
+  <!-- Agent -->
+  <rect x="330" y="240" width="200" height="150" rx="12" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+  <text x="430" y="272" font-size="16" font-weight="bold" text-anchor="middle" fill="#4c1d95">Micro XRCE-DDS</text>
+  <text x="430" y="292" font-size="16" font-weight="bold" text-anchor="middle" fill="#4c1d95">Agent</text>
+  <text x="430" y="318" font-size="12" text-anchor="middle" fill="#5b21b6">udp4 -p 8888</text>
+  <text x="430" y="342" font-size="11" text-anchor="middle" fill="#5b21b6">uORB ⇄ DDS tercümanı</text>
+  <text x="430" y="360" font-size="11" text-anchor="middle" fill="#5b21b6">DataWriter: /fmu/out</text>
+  <text x="430" y="376" font-size="11" text-anchor="middle" fill="#5b21b6">DataReader: /fmu/in</text>
+  <line x1="250" y1="388" x2="328" y2="340" stroke="#374151" stroke-width="2" marker-end="url(#aK)" marker-start="url(#aK)"/>
+  <text x="262" y="352" font-size="11" fill="#374151" transform="rotate(-32 262 352)">UDP 8888</text>
+
+  <!-- PX4 topics -->
+  <g font-size="13">
+    <rect x="610" y="140" width="300" height="52" rx="26" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="760" y="162" text-anchor="middle" font-weight="bold" fill="#1e3a8a">/fmu/out/vehicle_status</text>
+    <text x="760" y="180" text-anchor="middle" font-size="11" fill="#1e40af">VehicleStatus · mod, arm, preflight</text>
+
+    <rect x="610" y="222" width="300" height="52" rx="26" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="760" y="244" text-anchor="middle" font-weight="bold" fill="#1e3a8a">/fmu/out/vehicle_local_position</text>
+    <text x="760" y="262" text-anchor="middle" font-size="11" fill="#1e40af">VehicleLocalPosition · x, y, z, hız, ref</text>
+
+    <rect x="610" y="304" width="300" height="52" rx="26" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="760" y="326" text-anchor="middle" font-weight="bold" fill="#1e3a8a">/fmu/out/vehicle_global_position</text>
+    <text x="760" y="344" text-anchor="middle" font-size="11" fill="#1e40af">VehicleGlobalPosition · enlem, boylam, alt (AMSL)</text>
+
+    <rect x="610" y="540" width="300" height="52" rx="26" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+    <text x="760" y="562" text-anchor="middle" font-weight="bold" fill="#7c2d12">/fmu/in/vehicle_command</text>
+    <text x="760" y="580" text-anchor="middle" font-size="11" fill="#9a3412">VehicleCommand · mod, arm, reposition, RTL</text>
+  </g>
+
+  <!-- Agent -> out topics -->
+  <path d="M532,280 C570,280 570,166 608,166" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#aB)"/>
+  <path d="M532,300 C570,300 570,248 608,248" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#aB)"/>
+  <path d="M532,320 C570,320 570,330 608,330" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#aB)"/>
+  <!-- in topic -> Agent -->
+  <path d="M608,566 C560,566 570,372 534,372" fill="none" stroke="#ea580c" stroke-width="2" marker-end="url(#aO)"/>
+
+  <!-- Nodes -->
+  <g>
+    <rect x="990" y="140" width="200" height="74" rx="10" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+    <text x="1090" y="170" font-size="16" font-weight="bold" text-anchor="middle" fill="#111827">telemetry_node</text>
+    <text x="1090" y="192" font-size="11" text-anchor="middle" fill="#374151">telemetriyi okur, özetler</text>
+
+    <rect x="990" y="330" width="200" height="74" rx="10" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+    <text x="1090" y="360" font-size="16" font-weight="bold" text-anchor="middle" fill="#111827">health_node</text>
+    <text x="1090" y="382" font-size="11" text-anchor="middle" fill="#374151">tazelik · aralık · çapraz kontrol</text>
+
+    <rect x="990" y="510" width="200" height="90" rx="10" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+    <text x="1090" y="540" font-size="16" font-weight="bold" text-anchor="middle" fill="#111827">mission_node</text>
+    <text x="1090" y="562" font-size="11" text-anchor="middle" fill="#374151">kalk → hedefe git → bekle → RTL</text>
+    <text x="1090" y="580" font-size="11" text-anchor="middle" fill="#374151">sağlık bozuksa → RTL</text>
+  </g>
+
+  <!-- out topics -> nodes -->
+  <path d="M912,166 C950,166 950,170 988,170" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#aB)"/>
+  <path d="M912,170 C960,190 940,520 988,530" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#aB)"/>
+  <path d="M912,248 C950,248 950,190 988,190" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#aB)"/>
+  <path d="M912,252 C965,270 945,545 988,550" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#aB)"/>
+  <path d="M912,330 C950,330 950,360 988,360" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#aB)"/>
+  <!-- mission -> in topic -->
+  <path d="M988,575 C950,575 950,566 912,566" fill="none" stroke="#ea580c" stroke-width="2" marker-end="url(#aO)"/>
+
+  <!-- Our topics -->
+  <rect x="1222" y="232" width="180" height="52" rx="26" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="1312" y="254" font-size="13" font-weight="bold" text-anchor="middle" fill="#14532d">/astron/telemetry</text>
+  <text x="1312" y="272" font-size="11" text-anchor="middle" fill="#166534">String (JSON özet)</text>
+
+  <rect x="1222" y="422" width="180" height="52" rx="26" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="1312" y="444" font-size="13" font-weight="bold" text-anchor="middle" fill="#14532d">/astron/health</text>
+  <text x="1312" y="462" font-size="11" text-anchor="middle" fill="#166534">String (healthy, problems)</text>
+
+  <path d="M1192,177 C1260,177 1300,200 1305,230" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#aG)"/>
+  <path d="M1305,286 C1300,330 1250,360 1194,365" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#aG)"/>
+  <path d="M1192,380 C1260,380 1300,395 1305,420" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#aG)"/>
+  <path d="M1305,476 C1300,520 1250,550 1194,555" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#aG)"/>
+
+  <!-- Legend -->
+  <g font-size="13" fill="#374151">
+    <text x="40" y="690" font-weight="bold" fill="#111827">Gösterim</text>
+    <line x1="40" y1="714" x2="90" y2="714" stroke="#2563eb" stroke-width="2.5" marker-end="url(#aB)"/>
+    <text x="100" y="719">PX4 → ROS 2 (telemetri, /fmu/out)</text>
+    <line x1="380" y1="714" x2="430" y2="714" stroke="#ea580c" stroke-width="2.5" marker-end="url(#aO)"/>
+    <text x="440" y="719">ROS 2 → PX4 (komut, /fmu/in)</text>
+    <line x1="700" y1="714" x2="750" y2="714" stroke="#16a34a" stroke-width="2.5" marker-end="url(#aG)"/>
+    <text x="760" y="719">node'lar arası kendi topic'lerimiz (/astron)</text>
+    <rect x="1110" y="702" width="40" height="22" rx="11" fill="#f1f5f9" stroke="#64748b"/>
+    <text x="1160" y="719">topic</text>
+    <rect x="1220" y="702" width="40" height="22" rx="4" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+    <text x="1270" y="719">ROS 2 node</text>
+    <text x="40" y="752" font-size="12" fill="#6b7280">Oklar mesajın akış yönünü gösterir. Ok bir node'dan çıkıyorsa node o topic'e yazar (publisher), node'a giriyorsa okur (subscriber).</text>
+  </g>
+</svg>
